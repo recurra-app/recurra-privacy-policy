@@ -133,3 +133,4 @@ We may update this policy from time to time. Any changes will be reflected on th
 ## Contact
 
 If you have questions about this privacy policy, or want to access, correct, or delete your data, please contact us at recurra.app@gmail.com.
+

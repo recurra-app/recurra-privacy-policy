@@ -1,6 +1,6 @@
 # Recurra — Privacy Policy
 
-**Last updated: December 30, 2026**
+**Last updated: December 31, 2026**
 
 ## Overview
 
@@ -94,7 +94,7 @@ You can also ask us to delete your analytics and purchase records without deleti
 - **Push tokens:** until you sign out on that device or delete your account. We keep the 10 most recent devices per account. Delivery records for each notification are deleted after we check whether it arrived, usually within a few hours.
 - **Website email list:** until you ask us to remove your address.
 - **Analytics (PostHog):** up to 12 months. Analytics linked to your account are deleted sooner if you delete your account or ask us to delete them.
-- **Purchase records (RevenueCat):** while your account exists. They are deleted within 30 days of you deleting your account or asking us to delete them. Apple and Google keep their own records of purchases made through their stores, which we cannot delete.
+- **Purchase records (RevenueCat):** while your account exists. They are deleted within 30 days of you deleting your account or asking us to delete them. Copies in RevenueCat's backups are removed on RevenueCat's own schedule, generally within 90 days after that. Apple and Google keep their own records of purchases made through their stores, which we cannot delete.
 
 ## Data We Do Not Collect
 
